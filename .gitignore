@@ -1,0 +1,24 @@
+# Maven build output
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+**/*.tar.gz
+backend/.project
+backend/.classpath
+backend/.settings/
+
+# Node dependencies and builds
+**/node_modules/
+**/dist/
+**/dist-ssr/
+frontend/*.local
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+*.iws
+Thumbs.db
+.DS_Store
